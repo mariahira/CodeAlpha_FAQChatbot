@@ -1,16 +1,56 @@
-# React + Vite
+# 🤖 FAQ Chatbot – CodeAlpha Task 2
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is part of the CodeAlpha AI Internship (Task 2).
 
-Currently, two official plugins are available:
+## 📌 Description
+An AI-powered FAQ Chatbot that uses NLP preprocessing and TF-IDF + Cosine Similarity to match user questions with the most relevant answers.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 🚀 Features
+- FAQ dataset (AI, ML, React, etc.)
+- Text preprocessing (tokenization, cleaning, stopwords removal)
+- TF-IDF vectorization
+- Cosine similarity matching
+- Chatbot UI using React
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
+- React + Vite
+- JavaScript
+- NLP concepts (custom implementation)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🧠 How it works
+1. User enters a question
+2. Text is cleaned and tokenized
+3. TF-IDF vectors are generated
+4. Cosine similarity is calculated
+5. Best matching FAQ answer is shown
+
+---
+
+## 📁 Project Structure
+src/
+ ├── FAQChatbot.jsx
+ ├── App.jsx
+ ├── main.jsx
+
+---
+
+## 📌 Internship Info
+- Organization: CodeAlpha
+- Task: Task 2 – FAQ Chatbot
+- Domain: AI / NLP
+
+---
+
+## 🔗 GitHub Repository
+https://github.com/mariahira/CodeAlpha_FAQChatbot
+
+---
+
+## 👨‍💻 Author
+Built as part of CodeAlpha AI Internship
